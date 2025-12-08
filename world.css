@@ -1,0 +1,171 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f5f5f5;
+}
+
+header {
+  background-color: #4a5568;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2em;
+}
+
+main {
+  max-width: 1200px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+
+#controls {
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+#controls label {
+  font-weight: bold;
+  color: #4a5568;
+}
+
+#controls input[type="search"] {
+  flex: 1;
+  min-width: 200px;
+  padding: 10px;
+  border: 1px solid #cbd5e0;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+#controls input[type="search"]:focus {
+  outline: none;
+  border-color: #4299e1;
+  box-shadow: 0 0 0 3px rgba(66, 153, 225, 0.1);
+}
+
+#controls button {
+  background-color: #4299e1;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: bold;
+  transition: background-color 0.2s;
+}
+
+#controls button:hover {
+  background-color: #3182ce;
+}
+
+#controls button:active {
+  background-color: #2c5282;
+}
+
+
+#lookup-cities {
+  background-color: #48bb78;
+}
+
+#lookup-cities:hover {
+  background-color: #38a169;
+}
+
+#lookup-cities:active {
+  background-color: #2f855a;
+}
+
+
+#result {
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  min-height: 200px;
+}
+
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+thead {
+  background-color: #4a5568;
+  color: white;
+}
+
+thead th {
+  padding: 12px;
+  text-align: left;
+  font-weight: bold;
+  border-bottom: 2px solid #2d3748;
+}
+
+tbody tr {
+  border-bottom: 1px solid #e2e8f0;
+  transition: background-color 0.2s;
+}
+
+tbody tr:hover {
+  background-color: #f7fafc;
+}
+
+tbody tr:last-child {
+  border-bottom: none;
+}
+
+tbody td {
+  padding: 12px;
+  color: #2d3748;
+}
+
+
+@media (max-width: 768px) {
+  #controls {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  
+  #controls input[type="search"] {
+    width: 100%;
+  }
+  
+  #controls button {
+    width: 100%;
+  }
+  
+  table {
+    font-size: 14px;
+  }
+  
+  thead th,
+  tbody td {
+    padding: 8px;
+  }
+}
+
+
+#result:empty::before {
+  content: "Enter a country name and click 'Lookup Country' or 'Lookup Cities' to search...";
+  color: #a0aec0;
+  font-style: italic;
+  display: block;
+  text-align: center;
+  padding: 40px;
+}
